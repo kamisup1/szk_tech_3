@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "SerwisHotel.Controllers.KlienciController",
+    "Method": "GetAll",
+    "RelativePath": "api/klienci",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.KlienciController",
+    "Method": "Create",
+    "RelativePath": "api/klienci",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "klient",
+        "Type": "SerwisHotel.Entities.Klient",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.KlienciController",
+    "Method": "GetById",
+    "RelativePath": "api/klienci/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.KlienciController",
+    "Method": "Delete",
+    "RelativePath": "api/klienci/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.RezerwacjeController",
+    "Method": "GetAll",
+    "RelativePath": "api/rezerwacje",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.RezerwacjeController",
+    "Method": "Create",
+    "RelativePath": "api/rezerwacje",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "r",
+        "Type": "SerwisHotel.Entities.Rezerwacja",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SerwisHotel.Controllers.RezerwacjeController",
+    "Method": "Anuluj",
+    "RelativePath": "api/rezerwacje/{id}/anuluj",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
